@@ -11,4 +11,4 @@ FIrst, upload the windows server 2019 and VMware VCSA files from CYBERSHARE into
 
 
 ### Deliverable 1
-<img width="1442" height="694" alt="image" src="https://github.com/user-attachments/assets/8700501b-cfdf-4945-9d34-745686452b0d" />
+<img width="790" height="374" alt="image" src="https://github.com/user-attachments/assets/460802f7-f144-4c3a-8e44-d9a3a0c44ac9" />
