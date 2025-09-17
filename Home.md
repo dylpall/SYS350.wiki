@@ -1,5 +1,5 @@
 Welcome to SYS350
 
-[Milestone 1](https://github.com/dylpall/SYS350/wiki/Milestone-1-Hypervisor-Installation)
+#[Milestone 1](https://github.com/dylpall/SYS350/wiki/Milestone-1-Hypervisor-Installation)
 
-[Milestone 2](https://github.com/dylpall/SYS350/wiki/Milestone-2-%E2%80%90-AD,-vCenter,-and-SSO-Integration)
+# [Milestone 2](https://github.com/dylpall/SYS350/wiki/Milestone-2-%E2%80%90-AD,-vCenter,-and-SSO-Integration)
