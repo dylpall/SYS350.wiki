@@ -4,3 +4,24 @@
 ### Deliverable 2
 <img width="263" height="454" alt="image" src="https://github.com/user-attachments/assets/46fd5c8c-513c-493e-8d28-451fc74e6c4c" />
 
+
+## Setting up DHCP
+* I created a DHCP server on my DC01, click `Add Roles and Features`. Then click next and next then select `DHCP Server` as shown below.
+<img width="779" height="556" alt="image" src="https://github.com/user-attachments/assets/7e14114c-b456-43e3-b132-6b6ebc5ba5a5" />
+
+* You will get a flag in the top right to finish the installation, go through and don't change anything keep it as is
+* Right click under DHCP and select `DHCP Manager`
+<img width="804" height="419" alt="image" src="https://github.com/user-attachments/assets/dccdcf57-d70f-4336-904f-b6147b9a6825" />
+
+* Right click on IPv4 and select `new scope` this will take you through the wizard to setup your DHCP score
+<img width="724" height="429" alt="image" src="https://github.com/user-attachments/assets/bb6366f1-382f-4300-9af6-ce40ee22e258" />
+<img width="521" height="424" alt="image" src="https://github.com/user-attachments/assets/0231fc82-e34b-44e1-9fb0-5f5d2ae661ff" />
+
+* Skip `Exclusions and Delay`
+* Leave lease duration as is (8 days)
+* Yes, configure DHCP options now
+<img width="512" height="426" alt="image" src="https://github.com/user-attachments/assets/4871167a-c015-4915-a6cb-a912406ae6a7" /> 
+<img width="918" height="271" alt="image" src="https://github.com/user-attachments/assets/df430d7f-c349-4f2b-9791-d3c13faf2954" />
+
+**BAM all configured**
+
