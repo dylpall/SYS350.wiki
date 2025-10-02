@@ -25,3 +25,7 @@
 
 **BAM all configured**
 
+# Step 2: Creating Template
+* I created a new xubuntu VM
+<img width="1557" height="40" alt="image" src="https://github.com/user-attachments/assets/0da8746a-6f92-44b6-a947-2a63f51bb199" />
+
