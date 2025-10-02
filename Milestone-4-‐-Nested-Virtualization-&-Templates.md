@@ -29,5 +29,5 @@
 * I created a new xubuntu VM
 <img width="1557" height="40" alt="image" src="https://github.com/user-attachments/assets/0da8746a-6f92-44b6-a947-2a63f51bb199" />
 
-* Setup basic config, new user, `apt update`. Powered off, removed CD-ROM, took snapshot named base.
+* Setup basic config, new user, `apt update`, install perl, then power off, removed CD-ROM, took snapshot named base.
 * Converted it to a template in vCenter interface by right-clicking on the VM and moving my cursor to the `Clone` and clicking `Clone to Template`
