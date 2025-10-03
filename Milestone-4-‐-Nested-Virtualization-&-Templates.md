@@ -1,10 +1,3 @@
-### Deliverable 1
-<img width="733" height="238" alt="image" src="https://github.com/user-attachments/assets/337f5159-136c-424c-8333-38d00aba086a" />
-
-### Deliverable 2
-<img width="263" height="454" alt="image" src="https://github.com/user-attachments/assets/46fd5c8c-513c-493e-8d28-451fc74e6c4c" />
-
-
 ## Setting up DHCP
 * I created a DHCP server on my DC01, click `Add Roles and Features`. Then click next and next then select `DHCP Server` as shown below.
 <img width="779" height="556" alt="image" src="https://github.com/user-attachments/assets/7e14114c-b456-43e3-b132-6b6ebc5ba5a5" />
@@ -32,9 +25,16 @@
 * Setup basic config, new user, `apt update`, install perl, then power off, removed CD-ROM, took snapshot named base.
 * Converted it to a template in vCenter interface by right-clicking on the VM and moving my cursor to the `Clone` and clicking `Clone to Template`
 
+### Deliverable 1
+<img width="733" height="238" alt="image" src="https://github.com/user-attachments/assets/337f5159-136c-424c-8333-38d00aba086a" />
+
+### Deliverable 2
+<img width="263" height="454" alt="image" src="https://github.com/user-attachments/assets/46fd5c8c-513c-493e-8d28-451fc74e6c4c" />
+
 ### Deliverable 3
 <img width="698" height="468" alt="image" src="https://github.com/user-attachments/assets/d99d9009-26ce-4dc5-ac4b-10d88da0a8fd" />
 
 
 ### Deliverable 4
 <img width="604" height="594" alt="image" src="https://github.com/user-attachments/assets/f0cb6758-f5b9-4273-96a2-386614aae299" />
+<img width="1014" height="506" alt="image" src="https://github.com/user-attachments/assets/24f1f6a5-50f2-46c3-9d6a-92a2d0437cb4" />
