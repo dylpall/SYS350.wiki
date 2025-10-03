@@ -25,6 +25,40 @@
 * Setup basic config, new user, `apt update`, install perl, then power off, removed CD-ROM, took snapshot named base.
 * Converted it to a template in vCenter interface by right-clicking on the VM and moving my cursor to the `Clone` and clicking `Clone to Template`
 
+* Add the xubuntu-specifications
+<img width="1052" height="513" alt="image" src="https://github.com/user-attachments/assets/e1dd8732-f00f-43f0-b783-d59f8530cd55" />
+(Set the domain, dns, time zone, computer name)
+
+* Create a new VM from the template by right-clicking the template, then clicking `New VM from this template`
+* Give it a name, put it in datastore, make sure you select `Xubuntu-specifications` that you created earlier **AND** also customize the operating system
+<img width="512" height="549" alt="image" src="https://github.com/user-attachments/assets/4369b579-55ff-43c3-9c0e-1cce3ef7256e" />
+
+## Creating rocky template
+* Make a new VM
+  * Thin disk
+  * 2 CPU
+  * 350-Internal
+  * 4 GB memory
+* Once powered on, go through setup
+  * Make deployer accoutn
+  * Setup basic passwords
+  * `sudo yum upgrade -y`
+  * Make sure perl is install `sudo yum install perl`
+* Shutdown, install VM-tools, then remove CDROM and be sure to take a **snapshot**
+* Afterwards clone to template like earlier
+<img width="172" height="35" alt="image" src="https://github.com/user-attachments/assets/622bf0e3-af5e-4f7a-b5a9-eadd977647db" /> 
+<img width="202" height="31" alt="image" src="https://github.com/user-attachments/assets/8c454a71-fb05-4fb1-8c99-f04097d604ca" />
+
+* Then, create a Rocky8-Specification
+<img width="1057" height="519" alt="image" src="https://github.com/user-attachments/assets/e0b59e75-827d-4a71-8410-ffdae3c8c06b" />
+Set dns, domain, time zone, computer name
+
+* Create new VM from the template and make sure you include the new specifications
+  * Power on and set up networking
+
+
+***
+
 ### Deliverable 1
 <img width="733" height="238" alt="image" src="https://github.com/user-attachments/assets/337f5159-136c-424c-8333-38d00aba086a" />
 
