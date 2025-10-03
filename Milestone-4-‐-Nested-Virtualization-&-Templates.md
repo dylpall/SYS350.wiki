@@ -31,3 +31,6 @@
 
 * Setup basic config, new user, `apt update`, install perl, then power off, removed CD-ROM, took snapshot named base.
 * Converted it to a template in vCenter interface by right-clicking on the VM and moving my cursor to the `Clone` and clicking `Clone to Template`
+
+### Deliverable 3
+<img width="698" height="468" alt="image" src="https://github.com/user-attachments/assets/d99d9009-26ce-4dc5-ac4b-10d88da0a8fd" />
