@@ -19,5 +19,5 @@ sudo apt install git-all (Make sure you install git or else you cannot clone you
 ### Deliverable 2
 <img width="1212" height="879" alt="image" src="https://github.com/user-attachments/assets/c2777e5c-7ef8-4801-8edd-cf58fddd7caa" />
 
-
+### [Code](https://github.com/dylpall/SYS350/blob/main/VMpyvmomi.py)
 ### [Demo video](https://drive.google.com/file/d/1lUqcO6iV4_ci07ZYsXEfTDmqMSdytFcd/view?usp=sharing)
