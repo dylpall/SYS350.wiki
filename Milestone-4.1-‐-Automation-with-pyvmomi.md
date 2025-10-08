@@ -20,4 +20,4 @@ sudo apt install git-all (Make sure you install git or else you cannot clone you
 <img width="1212" height="879" alt="image" src="https://github.com/user-attachments/assets/c2777e5c-7ef8-4801-8edd-cf58fddd7caa" />
 
 
-[Demo video](https://drive.google.com/file/d/1lUqcO6iV4_ci07ZYsXEfTDmqMSdytFcd/view?usp=sharing)
+### [Demo video](https://drive.google.com/file/d/1lUqcO6iV4_ci07ZYsXEfTDmqMSdytFcd/view?usp=sharing)
