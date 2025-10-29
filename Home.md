@@ -7,3 +7,5 @@ Welcome to SYS350
 # [Milestone 4](https://github.com/dylpall/SYS350/wiki/Milestone-4-%E2%80%90-Nested-Virtualization-&-Templates)
 
 # [Milestone 5.1](https://github.com/dylpall/SYS350/wiki/Milestone-5-%E2%80%90-Automation-with-pyvmomi)
+
+# [Milestone 6](https://github.com/dylpall/SYS350/wiki/Milestone-6-%E2%80%90-HyperV)
