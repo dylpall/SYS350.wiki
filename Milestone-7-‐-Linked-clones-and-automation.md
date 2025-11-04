@@ -21,3 +21,6 @@
 ### Deliverable 1
 Found under C:\Users\Public\Documents\Hyper-V\Virtual Hard Disks  
 <img width="353" height="506" alt="image" src="https://github.com/user-attachments/assets/1edfea39-fbf0-4af6-853e-f7952db2be42" />
+
+### Deliverable 2
+<img width="1016" height="867" alt="image" src="https://github.com/user-attachments/assets/ee876636-042a-4bd5-9827-d3c8152d0792" />
