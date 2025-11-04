@@ -48,5 +48,6 @@ Now it is on the LAN-INTERNAL network
 <img width="1224" height="174" alt="image" src="https://github.com/user-attachments/assets/dd736720-0292-48d7-960e-51e2cef158a2" />
 <img width="716" height="692" alt="image" src="https://github.com/user-attachments/assets/4aea2ba7-c576-4b82-9436-1e6a7ba6d382" />
 
+[Code](https://github.com/dylpall/SYS350/blob/main/linked-clone-VM.ps1)
 ## Reflection
 Pyvmomi was a lot more dragging than HyperV, the commands seemed more complex and too construct. vCenter was super light and simple as the GUI was easy to navigate and resourceful. Another note is Powershell support is easier to come by as more tools and guides are at your disposal.
