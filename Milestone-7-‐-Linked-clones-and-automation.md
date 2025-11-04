@@ -14,7 +14,11 @@
   * Differencing (as we are making a child disk)
 <img width="714" height="308" alt="image" src="https://github.com/user-attachments/assets/9a26c006-e971-4d2c-a68a-641fa10a9050" />
 * Now create sonofubuntu VM
-
+  * 2 CPU
+  * 4 GB Mem
+  * Disable secure boot
+  * Use new VHDX disk `sonofubuntu`
+  * Start VM
 
 # Deliverables
 
