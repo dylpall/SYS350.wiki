@@ -10,4 +10,4 @@ Welcome to SYS350
 
 # [Milestone 6 - HyperV](https://github.com/dylpall/SYS350/wiki/Milestone-6-%E2%80%90-HyperV)
 
-# [Milestone 7 - Linked clones & automation](https://github.com/dylpall/SYS350/wiki/Milestone-7-%E2%80%90-Linked-clones-and-automation)
+# [Milestone 7.1 - Linked clones & automation](https://github.com/dylpall/SYS350/wiki/Milestone-7-%E2%80%90-Linked-clones-and-automation)
