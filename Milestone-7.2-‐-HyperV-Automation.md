@@ -8,6 +8,6 @@ Get-VM | Select-Object Name, @{N="IPAddress"; E={(Get-VMNetworkAdapter -VMName $
 ```
 Get-VM -Name "Ubuntu-test" | Select-Object Name, State, MemoryAssigned, ProcessorCount, Uptime, Generation, NetworkAdapters
 ```
-* You can change the name of the VM to any of your VMs
+* You can change the name of the VM
 <img width="969" height="164" alt="image" src="https://github.com/user-attachments/assets/fa108436-8a30-45d1-9c72-a972248e609b" />
 
