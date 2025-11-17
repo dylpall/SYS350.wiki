@@ -86,15 +86,12 @@ Once logged in you will now be presented with your dashboard.
 microstack launch cirros --name test
 ``
 
+After that's completed it will prompt you with a message on how to SSH into the new VM. If it asks for a password, the default password is **gocubsgo**
 
+Once you SSH you can use regular linux commands. You can also view the instance from the web UI. Click on the “Instances” tab on the left.
 # Deliverables 
 ## Deliverable 1
 <img width="846" height="583" alt="image" src="https://github.com/user-attachments/assets/9ae79143-66c0-4c6f-85fe-4e44fae19f9e" />
 
 ## Deliverable 2
 <img width="935" height="751" alt="image" src="https://github.com/user-attachments/assets/255c7958-600c-40ee-a3c0-de0cc750c509" />
-
-## Deliverable 3
-<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/0687725c-5a2f-43c3-b6e6-79fab731ccf0" />
-
-
