@@ -69,7 +69,11 @@ sudo ufw status
 * Enter password on login
 <img width="373" height="454" alt="image" src="https://github.com/user-attachments/assets/38dc4234-0bc6-4aff-85c1-5a9fb0367ee2" />
 
+## Firefox setup
+* Ran into an issue with Ubuntu 22.04 and firefox so I had downgrade the firefox version  
+Following this link, I was able to get it up and working:
 
+https://ubuntuhandbook.org/index.php/2022/04/install-firefox-deb-ubuntu-22-04/
 # Deliverables 
 ## Deliverable 1
 <img width="846" height="583" alt="image" src="https://github.com/user-attachments/assets/9ae79143-66c0-4c6f-85fe-4e44fae19f9e" />
