@@ -68,3 +68,8 @@ sudo ufw status
 * Click "Connect"
 * Enter password on login
 <img width="373" height="454" alt="image" src="https://github.com/user-attachments/assets/38dc4234-0bc6-4aff-85c1-5a9fb0367ee2" />
+
+
+# Deliverables 
+## Deliverable 1
+<img width="846" height="583" alt="image" src="https://github.com/user-attachments/assets/9ae79143-66c0-4c6f-85fe-4e44fae19f9e" />
