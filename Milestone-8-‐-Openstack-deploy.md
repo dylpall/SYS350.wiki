@@ -1,0 +1,70 @@
+# Setup
+* Install Ubuntu onto super using rufus
+* Setup networking
+* Ensure everything is properly setup before continuing
+<img width="812" height="510" alt="image" src="https://github.com/user-attachments/assets/2a74e92f-f8fb-469b-8ccb-4ee6b7e348b3" />
+
+# XRDP setup
+## Step 1: Install Desktop Environment
+```
+sudo apt update
+```
+
+### Install Xfce desktop environment:
+```
+sudo apt install xfce4 xfce4-goodies -y
+```
+
+## Step 2: Install xrdp
+
+### Install xrdp package:
+```
+sudo apt install xrdp -y
+```
+
+### Check xrdp status:
+```
+sudo systemctl status xrdp
+```
+**Should show active (running)**
+
+**If not running, start it manually:** `sudo systemctl start xrdp`
+
+## Step 3: Configure xrdp Session
+
+### Create .xsession file for your user:
+```
+echo "xfce4-session" | tee ~/.xsession
+```
+
+This tells xrdp to use Xfce as the desktop environment
+
+
+### Restart xrdp service:
+```
+sudo systemctl restart xrdp
+```
+
+## Step 4: Configure Firewall
+
+### Find your local machine's public IP:
+`curl ifconfig.me`
+
+Allow RDP connections from your IP:
+`sudo ufw allow from **YOUR_LOCAL_IP**/32 to any port 3389`
+
+Replace **YOUR_LOCAL_IP** with the IP from step 1
+
+
+### Verify firewall status:
+```
+sudo ufw status
+```
+
+## Step 5: Connect from Your Client
+* Open "Remote Desktop Connection"
+* Enter server's public IP address
+* Enter your Ubuntu username
+* Click "Connect"
+* Enter password on login
+<img width="373" height="454" alt="image" src="https://github.com/user-attachments/assets/38dc4234-0bc6-4aff-85c1-5a9fb0367ee2" />
