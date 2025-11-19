@@ -98,4 +98,4 @@ Once you SSH you can use regular linux commands. You can also view the instance 
 
 # Add-on Submissions
 ## Deliverable 3
-<img width="1380" height="787" alt="image" src="https://github.com/user-attachments/assets/1407964b-ca33-45e2-9a80-9d58e9f6dd8b" />
+<img width="1292" height="787" alt="image" src="https://github.com/user-attachments/assets/ec09b5a0-c36b-4c8b-9707-8c63da0a101c" />
