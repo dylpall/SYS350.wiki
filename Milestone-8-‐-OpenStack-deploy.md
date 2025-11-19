@@ -98,7 +98,7 @@ Once you SSH you can use regular linux commands. You can also view the instance 
 
 # Add-on Submissions
 ## Deliverable 3
-<img width="1394" height="948" alt="image" src="https://github.com/user-attachments/assets/86094963-5778-47f1-b599-dd438f2049a7" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/86094963-5778-47f1-b599-dd438f2049a7" />
 
 ## Deliverable 4
 <img width="958" height="603" alt="image" src="https://github.com/user-attachments/assets/c5a2b6be-1471-4734-896b-c748fce2ad15" />
