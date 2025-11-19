@@ -109,3 +109,8 @@ Once you SSH you can use regular linux commands. You can also view the instance 
 
 ## Deliverable 5
 <img width="800" height="540" alt="image" src="https://github.com/user-attachments/assets/75496175-4cdd-4cbd-a79a-25d16b75d0b2" />
+
+# Deliverable 6
+<img width="986" height="662" alt="image" src="https://github.com/user-attachments/assets/9054961e-ee3a-4e95-aec6-5f9b244aef01" />
+
+# Deliverable 7
