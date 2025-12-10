@@ -9,3 +9,4 @@
 4. Select the GParted Live (Default Settings) option
 
 <img width="822" height="627" alt="image" src="https://github.com/user-attachments/assets/741dc0e8-7eca-4c87-9242-f8f24d9aa4bf" />
+<img width="629" height="395" alt="image" src="https://github.com/user-attachments/assets/577f1415-89c8-4e1f-abc3-6dc4e16ff843" />
