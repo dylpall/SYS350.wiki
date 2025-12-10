@@ -20,3 +20,5 @@
 
 <img width="792" height="542" alt="image" src="https://github.com/user-attachments/assets/53cf5fe6-559b-4376-bcb4-e4af1ab2f571" />
 <img width="803" height="547" alt="image" src="https://github.com/user-attachments/assets/7fadb6d6-f477-4084-84a4-9e15fb01958e" />
+
+Once you have deleted the partitions, restart your super and unplug the USB.
