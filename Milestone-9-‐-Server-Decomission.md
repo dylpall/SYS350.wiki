@@ -1,3 +1,5 @@
+**At the end of the semester we must deconstruct our server to how it started orignally.**
+
 # Setup
 ## Deleting Drive Partitions
 
