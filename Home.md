@@ -15,3 +15,5 @@ Welcome to SYS350
 # [Milestone 7.2 - Automating HyperV](https://github.com/dylpall/SYS350/wiki/Milestone-7.2-%E2%80%90-HyperV-Automation)
 
 # [Milestone 8 - OpenStack Deploy](https://github.com/dylpall/SYS350/wiki/Milestone-8-%E2%80%90-Openstack-deploy)
+
+# [Milestone 9 - Server Decomission](https://github.com/dylpall/SYS350/wiki/Milestone-9-%E2%80%90-Server-Decomission)
